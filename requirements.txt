@@ -1,0 +1,16 @@
+# Core dependencies for the autonomous agent demo
+python>=3.8
+
+# Image processing
+Pillow>=9.0.0
+
+# Web UI
+Flask>=2.0.0
+
+# Data manipulation
+numpy>=1.20.0
+pandas>=1.2.0
+
+# Optional: Jupyter for notebook exploration
+jupyter>=1.0.0
+ipython>=7.0.0
